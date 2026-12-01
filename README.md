@@ -5,6 +5,11 @@
 
 > 只读取 ST 的 XML 数据库，不包含 ST 的任何代码或模板，不涉及 ST 许可问题。
 
+## GitHub
+
+仓库：https://github.com/feelingkeep997/pycubemx
+exe 直链：https://github.com/feelingkeep997/pycubemx/raw/main/dist/PyCubeMX.exe
+
 ## 下载 / 运行
 
 | 方式 | 命令 |
