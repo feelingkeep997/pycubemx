@@ -1,0 +1,2 @@
+275:2026-12-01 21:13:46,882 [INFO] UtilMem:74 - End LoadConfig() Used Memory: 98778456 Bytes (266338304)
+313:2026-12-01 21:13:48,253 [INFO] PinOutPanel:1463 - setPackage(STM32F103C8Tx,LQFP48)
